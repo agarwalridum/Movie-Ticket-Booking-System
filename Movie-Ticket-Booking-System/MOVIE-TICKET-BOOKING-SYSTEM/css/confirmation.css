@@ -1,0 +1,18 @@
+/* Ticket Confirmation Pass */
+.confirm{display:flex;justify-content:center;align-items:center;gap:12px;font-size:1.8rem;margin-bottom:24px}
+.confirm i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--green);font-style:normal;font-size:1.1rem}
+.ticket{max-width:760px;margin:0 auto;border:1px solid var(--line);border-radius:12px;padding:20px;background:var(--bg)} /* single colour, no gradient */
+.ticket-body{display:grid;grid-template-columns:110px 1fr 180px;gap:24px;align-items:center}
+.ticket-body .poster{padding:6px;font-size:.6rem}
+.ticket-body p{margin:6px 0}
+.qrbox{text-align:center;border-left:1px solid var(--line);padding-left:20px}
+.qrbox .qr{width:150px;height:150px;margin:0 auto 8px}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px;padding-top:20px;border-top:1px solid var(--line)}
+@media(max-width:760px){
+  .ticket-body{grid-template-columns:1fr;text-align:center}
+  .qrbox{border:0;padding:0}.ticket-body .poster{max-width:120px;margin:auto}
+}
+@media print{
+  .topbar,.crumbs,.actions,.confirm i{display:none}
+  body,.ticket{background:#fff;color:#000}.ticket{border-color:#000}
+}

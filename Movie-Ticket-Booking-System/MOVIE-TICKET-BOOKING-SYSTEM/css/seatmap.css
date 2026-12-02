@@ -1,0 +1,12 @@
+/* Interactive Seat Map */
+.screen{margin:0 auto 14px;max-width:760px;padding:18px;text-align:center;font-size:1.4rem;color:#222;background:var(--seat);border-radius:50% 50% 14px 14px / 30% 30% 14px 14px}
+.legend{display:flex;justify-content:center;gap:20px;margin-bottom:20px;font-size:.9rem}
+.legend i{display:inline-block;width:16px;height:16px;border-radius:5px;vertical-align:-3px;margin-right:6px}
+.map{display:grid;gap:7px;justify-content:center;overflow-x:auto;padding-bottom:12px}
+.row{display:flex;gap:7px;align-items:center}
+.row b{width:20px;font-weight:400;color:var(--muted)}
+.seat{width:24px;height:24px;border:0;border-radius:6px;background:var(--seat)}
+.seat.booked{background:var(--booked);cursor:not-allowed}
+.seat.sel{background:var(--gold)}
+.bar{position:sticky;bottom:0;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;margin-top:20px;padding:14px 0;background:var(--bg);border-top:1px solid var(--line)}
+.bar small{display:block;color:var(--gold)}
